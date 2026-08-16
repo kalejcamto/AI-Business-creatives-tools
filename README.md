@@ -65,6 +65,7 @@ AI LINKS solutions for small business and entrepreneur for workflow, ads creativ
 - [FLIKI AI](https//:www.fliki.ai) : videos from scratch ai gen
 - [HOURONE.AI](https://www.hourone.ai) : script to video in minutes
 - [PICTORY.AI](https://pictory.ai/) : script to video, articles to video.
+- [videos.social](https://videos.social/?utm_source=ai-business-creatives-tools&utm_medium=directory&utm_campaign=listing-wave-d) : blogs, PDFs, and prompts to editable faceless videos. 1 credit = 1 render.
 
 ### TRANSCRIPTION 
 - [OTTER.AI](https://otter.ai/) Voice to Text, then enter this text to CHATGPT 4. to train it to your tone and styel how you speak to create new content like the way you talk. Clone your writing tone and style!
